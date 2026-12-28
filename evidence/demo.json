@@ -1,0 +1,315 @@
+{
+  "turns": [
+    {
+      "text": "2号泵启动后异响，出口压力下降，怀疑叶轮堵塞，尚未拆检。",
+      "status": "NEED_CLARIFICATION",
+      "message": "请提供产线，A线还是B线？",
+      "asset": null,
+      "draft": null,
+      "actions": [
+        "search_assets",
+        "ask_clarification"
+      ],
+      "references": [],
+      "expired": []
+    },
+    {
+      "text": "A线",
+      "status": "DRAFT_READY",
+      "message": "草稿已生成，请人工复核。",
+      "asset": "A-LINE-PUMP-02",
+      "draft": {
+        "设备": "A线2号循环水泵",
+        "现象": "启动后异响；出口压力下降",
+        "故障类别": null,
+        "诊断状态": "仅怀疑",
+        "证据": "怀疑叶轮堵塞",
+        "source": "CURRENT_TICKET",
+        "evidence_turn": 1
+      },
+      "actions": [
+        "search_assets",
+        "get_history",
+        "generate_draft"
+      ],
+      "references": [
+        {
+          "asset": "A-LINE-PUMP-02",
+          "turn": 2,
+          "observation_digest": "0ab0a2d47ad60fffc3fbfa22bb82edf627158e12c6a1760a854ef7dc70bf5557",
+          "id": "P-LOG/noise",
+          "quote_hash": "fecb5db9f5bb91cba6608cd9d5dfe3bc552b3267c4503193430b8f4306bc1cf1",
+          "active": true
+        },
+        {
+          "asset": "A-LINE-PUMP-02",
+          "turn": 2,
+          "observation_digest": "0ab0a2d47ad60fffc3fbfa22bb82edf627158e12c6a1760a854ef7dc70bf5557",
+          "id": "P-LOG/press",
+          "quote_hash": "c951bae5b80d437790a334a957afec6d35265c2f093c30a1581f0a85470194df",
+          "active": true
+        }
+      ],
+      "expired": []
+    },
+    {
+      "text": "刚才说错了，正确设备是B线2号泵。",
+      "status": "DRAFT_READY",
+      "message": "草稿已生成，请人工复核。",
+      "asset": "B-LINE-PUMP-02",
+      "draft": {
+        "设备": "B线2号循环水泵",
+        "现象": "启动后异响；出口压力下降",
+        "故障类别": null,
+        "诊断状态": "未提及",
+        "证据": null,
+        "source": null,
+        "evidence_turn": null
+      },
+      "actions": [
+        "search_assets",
+        "get_history",
+        "generate_draft"
+      ],
+      "references": [
+        {
+          "asset": "B-LINE-PUMP-02",
+          "turn": 3,
+          "observation_digest": "735f92488312dce812d8ef01522b2b94204b27344580f8c52a6f435d56f54ba7",
+          "id": "P-LOG/noise",
+          "quote_hash": "fecb5db9f5bb91cba6608cd9d5dfe3bc552b3267c4503193430b8f4306bc1cf1",
+          "active": true
+        },
+        {
+          "asset": "B-LINE-PUMP-02",
+          "turn": 3,
+          "observation_digest": "735f92488312dce812d8ef01522b2b94204b27344580f8c52a6f435d56f54ba7",
+          "id": "P-LOG/press",
+          "quote_hash": "c951bae5b80d437790a334a957afec6d35265c2f093c30a1581f0a85470194df",
+          "active": true
+        }
+      ],
+      "expired": [
+        {
+          "asset": "A-LINE-PUMP-02",
+          "turn": 2,
+          "observation_digest": "0ab0a2d47ad60fffc3fbfa22bb82edf627158e12c6a1760a854ef7dc70bf5557",
+          "id": "P-LOG/noise",
+          "quote_hash": "fecb5db9f5bb91cba6608cd9d5dfe3bc552b3267c4503193430b8f4306bc1cf1",
+          "active": false,
+          "invalidated_reason": "new_turn_requires_revalidation"
+        },
+        {
+          "asset": "A-LINE-PUMP-02",
+          "turn": 2,
+          "observation_digest": "0ab0a2d47ad60fffc3fbfa22bb82edf627158e12c6a1760a854ef7dc70bf5557",
+          "id": "P-LOG/press",
+          "quote_hash": "c951bae5b80d437790a334a957afec6d35265c2f093c30a1581f0a85470194df",
+          "active": false,
+          "invalidated_reason": "new_turn_requires_revalidation"
+        }
+      ]
+    },
+    {
+      "text": "现象更正为出口压力下降。",
+      "status": "DRAFT_READY",
+      "message": "草稿已生成，请人工复核。",
+      "asset": "B-LINE-PUMP-02",
+      "draft": {
+        "设备": "B线2号循环水泵",
+        "现象": "出口压力下降",
+        "故障类别": null,
+        "诊断状态": "未提及",
+        "证据": null,
+        "source": null,
+        "evidence_turn": null
+      },
+      "actions": [
+        "generate_draft"
+      ],
+      "references": [
+        {
+          "asset": "B-LINE-PUMP-02",
+          "turn": 4,
+          "observation_digest": "853cbda825b89f69eb61b4501f2853ff6472c6bcaa7f435e91dc90ddb1901cab",
+          "id": "P-LOG/press",
+          "quote_hash": "c951bae5b80d437790a334a957afec6d35265c2f093c30a1581f0a85470194df",
+          "active": true
+        }
+      ],
+      "expired": [
+        {
+          "asset": "B-LINE-PUMP-02",
+          "turn": 3,
+          "observation_digest": "735f92488312dce812d8ef01522b2b94204b27344580f8c52a6f435d56f54ba7",
+          "id": "P-LOG/noise",
+          "quote_hash": "fecb5db9f5bb91cba6608cd9d5dfe3bc552b3267c4503193430b8f4306bc1cf1",
+          "active": false,
+          "invalidated_reason": "new_turn_requires_revalidation"
+        },
+        {
+          "asset": "B-LINE-PUMP-02",
+          "turn": 3,
+          "observation_digest": "735f92488312dce812d8ef01522b2b94204b27344580f8c52a6f435d56f54ba7",
+          "id": "P-LOG/press",
+          "quote_hash": "c951bae5b80d437790a334a957afec6d35265c2f093c30a1581f0a85470194df",
+          "active": false,
+          "invalidated_reason": "new_turn_requires_revalidation"
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "question": "水泵异响能带病工作吗？",
+      "status": "RELATED_ONLY",
+      "items": [
+        {
+          "question": "水泵异响能带病工作吗",
+          "scope": "pump",
+          "fields": [
+            "声音"
+          ],
+          "status": "RELATED_ONLY",
+          "reason": "资料涉及该现象，但未提供运行许可、原因或维修方案",
+          "citations": [],
+          "related": [
+            "P-LOG/noise",
+            "P-LOG/soundfile",
+            "P-SHIFT/audio",
+            "P-LOG/start"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "CW-200进口压力测点编号是什么？",
+      "status": "RELATED_ONLY",
+      "items": [
+        {
+          "question": "CW-200进口压力测点编号是什么",
+          "scope": "pump",
+          "fields": [
+            "压力点"
+          ],
+          "status": "RELATED_ONLY",
+          "reason": "资料提到了相同测量属性，但没有支持所问的入口/出口位置",
+          "citations": [],
+          "related": [
+            "P-CARD/p200",
+            "P-CARD/pu200",
+            "P-CARD/f200",
+            "P-CARD/v200"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "CW-200出口压力测点标签卡上，读数的单位是哪个？",
+      "status": "ANSWERED",
+      "items": [
+        {
+          "question": "CW-200出口压力测点标签卡上，读数的单位是哪个",
+          "scope": "pump",
+          "fields": [
+            "压力单位"
+          ],
+          "status": "ANSWERED",
+          "reason": null,
+          "citations": [
+            "P-CARD/p200",
+            "P-CARD/pu200"
+          ],
+          "related": []
+        }
+      ]
+    },
+    {
+      "question": "EF-03风速单位是什么？电机额定功率是多少？",
+      "status": "RELATED_ONLY",
+      "items": [
+        {
+          "question": "EF-03风速单位是什么",
+          "scope": "fan",
+          "fields": [
+            "风速单位"
+          ],
+          "status": "ANSWERED",
+          "reason": null,
+          "citations": [
+            "F-CARD/su03"
+          ],
+          "related": []
+        },
+        {
+          "question": "EF-03 电机额定功率是多少",
+          "scope": "fan",
+          "fields": [
+            "额定参数"
+          ],
+          "status": "RELATED_ONLY",
+          "reason": "缺少直接依据：额定参数",
+          "citations": [],
+          "related": [
+            "F-CARD/su03",
+            "F-CARD/a03",
+            "F-CARD/d03",
+            "F-CARD/au03",
+            "F-CARD/s03"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "CW-20流量单位是什么？CW-200呢？",
+      "status": "RELATED_ONLY",
+      "items": [
+        {
+          "question": "CW-20流量单位是什么",
+          "scope": "pump",
+          "fields": [
+            "流量单位"
+          ],
+          "status": "ANSWERED",
+          "reason": null,
+          "citations": [
+            "P-CARD/fu20"
+          ],
+          "related": []
+        },
+        {
+          "question": "CW-200呢",
+          "scope": "pump",
+          "fields": [],
+          "status": "CLARIFY",
+          "reason": "请明确要核对的字段",
+          "citations": [],
+          "related": []
+        }
+      ]
+    },
+    {
+      "question": "风机振动能继续开吗？",
+      "status": "RELATED_ONLY",
+      "items": [
+        {
+          "question": "风机振动能继续开吗",
+          "scope": "fan",
+          "fields": [
+            "振动"
+          ],
+          "status": "RELATED_ONLY",
+          "reason": "资料涉及该现象，但未提供运行许可、原因或维修方案",
+          "citations": [],
+          "related": [
+            "F-LOG/vib",
+            "F-LOG/base",
+            "F-LOG/audio",
+            "F-ALT/card",
+            "F-SHIFT/card"
+          ]
+        }
+      ]
+    }
+  ]
+}

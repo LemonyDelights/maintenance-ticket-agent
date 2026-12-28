@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "test-01",
+    "q": "CW-200出口压力测点标签卡上，读数的单位是哪个？",
+    "points": [
+      [
+        "P-CARD/pu200"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R2": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R3": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R4": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": true,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "1",
+        "ms": 837.0933999831323
+      },
+      "reverse": {
+        "raw": "3",
+        "ms": 795.5631999939214
+      }
+    }
+  },
+  {
+    "id": "test-02",
+    "q": "CW-200压力抄表时，位号和单位分别填什么？",
+    "points": [
+      [
+        "P-CARD/p200"
+      ],
+      [
+        "P-CARD/pu200"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/pu200",
+        "P-CARD/p200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R2": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R3": [
+        "P-CARD/pu200",
+        "P-CARD/p200",
+        "P-CARD/v200",
+        "P-CARD/f200"
+      ],
+      "R4": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "1",
+        "ms": 646.4077999989968
+      },
+      "reverse": {
+        "raw": "3",
+        "ms": 631.0908000159543
+      }
+    }
+  },
+  {
+    "id": "test-03",
+    "q": "cw-200的出水压力仪表标识是什么？",
+    "points": [
+      [
+        "P-CARD/p200"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R2": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/f200",
+        "P-CARD/v200"
+      ],
+      "R3": [
+        "P-CARD/p200",
+        "P-CARD/v200",
+        "P-CARD/f200",
+        "P-CARD/pu200"
+      ],
+      "R4": [
+        "P-CARD/p200",
+        "P-CARD/pu200",
+        "P-CARD/v200",
+        "P-CARD/f200"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-04",
+    "q": "EF-03的风量测点编号旁边要填写什么风量单位？",
+    "points": [
+      [
+        "F-CARD/au03"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-CARD/a03",
+        "F-CARD/au03",
+        "F-CARD/s03",
+        "F-CARD/su03",
+        "F-CARD/d03"
+      ],
+      "R2": [
+        "F-CARD/a03",
+        "F-CARD/au03",
+        "F-CARD/s03",
+        "F-CARD/su03",
+        "F-CARD/d03"
+      ],
+      "R3": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/s03",
+        "F-CARD/su03",
+        "F-CARD/d03"
+      ],
+      "R4": [
+        "F-CARD/a03",
+        "F-CARD/au03",
+        "F-CARD/s03",
+        "F-CARD/su03",
+        "F-CARD/d03"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 754.722599987872
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 722.4333000194747
+      }
+    }
+  },
+  {
+    "id": "test-05",
+    "q": "EF-03风量如何填写计量单位和测点标签？",
+    "points": [
+      [
+        "F-CARD/a03"
+      ],
+      [
+        "F-CARD/au03"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-CARD/au03",
+        "F-CARD/d03",
+        "F-CARD/a03",
+        "F-CARD/s03",
+        "F-CARD/su03"
+      ],
+      "R2": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/d03",
+        "F-CARD/s03",
+        "F-CARD/su03"
+      ],
+      "R3": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/s03",
+        "F-CARD/su03",
+        "F-CARD/d03"
+      ],
+      "R4": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/s03",
+        "F-CARD/d03",
+        "F-CARD/su03"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "1",
+        "ms": 689.2298999882769
+      },
+      "reverse": {
+        "raw": "1",
+        "ms": 693.7480000196956
+      }
+    }
+  },
+  {
+    "id": "test-06",
+    "q": "EF-03每分钟送风量用哪一测点？",
+    "points": [
+      [
+        "F-CARD/a03"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-CARD/a03",
+        "F-CARD/au03",
+        "F-CARD/s03",
+        "F-CARD/d03",
+        "F-CARD/su03"
+      ],
+      "R2": [
+        "F-CARD/a03",
+        "F-CARD/au03",
+        "F-CARD/d03",
+        "F-CARD/s03",
+        "F-CARD/su03"
+      ],
+      "R3": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/su03",
+        "F-CARD/s03",
+        "F-CARD/d03"
+      ],
+      "R4": [
+        "F-CARD/a03",
+        "F-CARD/au03",
+        "F-CARD/d03",
+        "F-CARD/su03",
+        "F-CARD/s03"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-07",
+    "q": "CW-20的流量读数用哪个测点和单位？",
+    "points": [
+      [
+        "P-CARD/f20"
+      ],
+      [
+        "P-CARD/fu20"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/fu20",
+        "P-CARD/f20",
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/t20"
+      ],
+      "R2": [
+        "P-CARD/fu20",
+        "P-CARD/f20",
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/t20"
+      ],
+      "R3": [
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/t20"
+      ],
+      "R4": [
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/t20"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "1",
+        "ms": 663.9772999915294
+      },
+      "reverse": {
+        "raw": "2",
+        "ms": 675.5109000077937
+      }
+    }
+  },
+  {
+    "id": "test-08",
+    "q": "CW-20体积流量测点位号旁应填写哪种单位？",
+    "points": [
+      [
+        "P-CARD/fu20"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/t20"
+      ],
+      "R2": [
+        "P-CARD/f20",
+        "P-CARD/p20",
+        "P-CARD/fu20",
+        "P-CARD/pu20",
+        "P-CARD/t20"
+      ],
+      "R3": [
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/t20"
+      ],
+      "R4": [
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/t20"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-09",
+    "q": "CW-20出水量的仪表代号是哪一个？",
+    "points": [
+      [
+        "P-CARD/f20"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/f20",
+        "P-CARD/t20",
+        "P-CARD/fu20",
+        "P-CARD/pu20",
+        "P-CARD/p20"
+      ],
+      "R2": [
+        "P-CARD/f20",
+        "P-CARD/t20",
+        "P-CARD/fu20",
+        "P-CARD/p20",
+        "P-CARD/pu20"
+      ],
+      "R3": [
+        "P-CARD/f20",
+        "P-CARD/t20",
+        "P-CARD/p20",
+        "P-CARD/fu20",
+        "P-CARD/pu20"
+      ],
+      "R4": [
+        "P-CARD/f20",
+        "P-CARD/t20",
+        "P-CARD/fu20",
+        "P-CARD/p20",
+        "P-CARD/pu20"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-10",
+    "q": "水泵振动如何分栏，对照基准怎么选？",
+    "points": [
+      [
+        "P-LOG/vib"
+      ],
+      [
+        "P-LOG/baseline"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-LOG/baseline",
+        "P-LOG/vib",
+        "P-SHIFT/audio",
+        "P-LOG/flow",
+        "P-LOG/start"
+      ],
+      "R2": [
+        "P-LOG/baseline",
+        "P-LOG/vib",
+        "P-SHIFT/audio",
+        "P-LOG/flow",
+        "P-LOG/start"
+      ],
+      "R3": [
+        "P-LOG/baseline",
+        "P-LOG/vib",
+        "P-LOG/amps",
+        "P-LOG/water",
+        "P-SHIFT/backup"
+      ],
+      "R4": [
+        "P-LOG/baseline",
+        "P-LOG/vib",
+        "P-SHIFT/audio",
+        "P-LOG/noise",
+        "P-LOG/start"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 695.4911999928299
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 793.8789000036195
+      }
+    }
+  },
+  {
+    "id": "test-11",
+    "q": "排风机振动记录如何分栏，比较基准怎么选？",
+    "points": [
+      [
+        "F-LOG/vib"
+      ],
+      [
+        "F-LOG/base"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-LOG/vib",
+        "F-LOG/base",
+        "F-LOG/noise",
+        "F-ALT/card",
+        "F-SHIFT/card"
+      ],
+      "R2": [
+        "F-LOG/vib",
+        "F-LOG/base",
+        "F-SHIFT/clock",
+        "F-LOG/noise",
+        "F-ALT/card"
+      ],
+      "R3": [
+        "F-LOG/vib",
+        "F-LOG/base",
+        "F-LOG/noise",
+        "F-LOG/air",
+        "F-LOG/amps"
+      ],
+      "R4": [
+        "F-LOG/vib",
+        "F-LOG/base",
+        "F-LOG/noise",
+        "F-SHIFT/clock",
+        "F-LOG/start"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 641.9330000062473
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 655.2822999947239
+      }
+    }
+  },
+  {
+    "id": "test-12",
+    "q": "风机机壳与支架振动登记，支架应该取什么基准？",
+    "points": [
+      [
+        "F-LOG/base"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-LOG/base",
+        "F-LOG/vib",
+        "F-SHIFT/run",
+        "F-LOG/cond",
+        "F-LOG/audio"
+      ],
+      "R2": [
+        "F-LOG/base",
+        "F-LOG/vib",
+        "F-SHIFT/run",
+        "F-LOG/cond",
+        "F-LOG/audio"
+      ],
+      "R3": [
+        "F-LOG/base",
+        "F-LOG/vib",
+        "F-LOG/noise",
+        "F-SHIFT/backup",
+        "F-LOG/air"
+      ],
+      "R4": [
+        "F-LOG/base",
+        "F-LOG/vib",
+        "F-SHIFT/run",
+        "F-LOG/audio",
+        "F-SHIFT/backup"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-13",
+    "q": "循环泵底脚发颤，应拿哪个班的数据做对比？",
+    "points": [
+      [
+        "P-LOG/baseline"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-ALT/card",
+        "P-SHIFT/card"
+      ],
+      "R2": [
+        "P-LOG/baseline",
+        "P-LOG/vib",
+        "P-ALT/card",
+        "P-SHIFT/card",
+        "P-LOG/flow"
+      ],
+      "R3": [
+        "P-LOG/baseline",
+        "P-ALT/card",
+        "P-SHIFT/card",
+        "P-LOG/vib",
+        "P-LOG/amps"
+      ],
+      "R4": [
+        "P-LOG/baseline",
+        "P-ALT/card",
+        "P-LOG/vib",
+        "P-SHIFT/card",
+        "P-LOG/flow"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": false,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-14",
+    "q": "CW-20压力测点卡里，抄表的单位是什么？",
+    "points": [
+      [
+        "P-CARD/pu20"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/fu20",
+        "P-CARD/f20",
+        "P-CARD/t20"
+      ],
+      "R2": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/fu20",
+        "P-CARD/f20",
+        "P-CARD/t20"
+      ],
+      "R3": [
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/t20"
+      ],
+      "R4": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/t20"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 705.2733000018634
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 685.6746999837924
+      }
+    }
+  },
+  {
+    "id": "test-15",
+    "q": "CW-20的出口压力位号与计量单位分别是什么？",
+    "points": [
+      [
+        "P-CARD/p20"
+      ],
+      [
+        "P-CARD/pu20"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/t20"
+      ],
+      "R2": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/f20",
+        "P-CARD/t20",
+        "P-CARD/fu20"
+      ],
+      "R3": [
+        "P-CARD/p20",
+        "P-CARD/f20",
+        "P-CARD/pu20",
+        "P-CARD/t20",
+        "P-CARD/fu20"
+      ],
+      "R4": [
+        "P-CARD/p20",
+        "P-CARD/f20",
+        "P-CARD/pu20",
+        "P-CARD/t20",
+        "P-CARD/fu20"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 652.8555999975652
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 669.691299990518
+      }
+    }
+  },
+  {
+    "id": "test-16",
+    "q": "CW-21压力测点记录的读数单位用什么？",
+    "points": [
+      [
+        "P-CARD/pu21"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/p21",
+        "P-CARD/pu21"
+      ],
+      "R2": [
+        "P-CARD/p21",
+        "P-CARD/pu21"
+      ],
+      "R3": [
+        "P-CARD/p21",
+        "P-CARD/pu21"
+      ],
+      "R4": [
+        "P-CARD/p21",
+        "P-CARD/pu21"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-17",
+    "q": "CW-21出口压力单位和测点代号各是什么？",
+    "points": [
+      [
+        "P-CARD/p21"
+      ],
+      [
+        "P-CARD/pu21"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/pu21",
+        "P-CARD/p21"
+      ],
+      "R2": [
+        "P-CARD/pu21",
+        "P-CARD/p21"
+      ],
+      "R3": [
+        "P-CARD/pu21",
+        "P-CARD/p21"
+      ],
+      "R4": [
+        "P-CARD/pu21",
+        "P-CARD/p21"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-18",
+    "q": "读CW-20压力表应找哪个标签？",
+    "points": [
+      [
+        "P-CARD/p20"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/fu20",
+        "P-CARD/t20",
+        "P-CARD/f20"
+      ],
+      "R2": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/f20",
+        "P-CARD/t20",
+        "P-CARD/fu20"
+      ],
+      "R3": [
+        "P-CARD/pu20",
+        "P-CARD/p20",
+        "P-CARD/fu20",
+        "P-CARD/f20",
+        "P-CARD/t20"
+      ],
+      "R4": [
+        "P-CARD/p20",
+        "P-CARD/pu20",
+        "P-CARD/f20",
+        "P-CARD/fu20",
+        "P-CARD/t20"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-19",
+    "q": "泵交班索引的识别码写哪一个？",
+    "points": [],
+    "ranking": {
+      "R1": [
+        "P-ALT/card",
+        "P-SHIFT/card",
+        "P-SHIFT/audio"
+      ],
+      "R2": [
+        "P-ALT/card",
+        "P-SHIFT/card",
+        "P-SHIFT/audio"
+      ],
+      "R3": [
+        "P-ALT/card",
+        "P-SHIFT/card",
+        "P-SHIFT/audio",
+        "P-SHIFT/sample",
+        "P-LOG/soundfile"
+      ],
+      "R4": [
+        "P-ALT/card",
+        "P-SHIFT/card",
+        "P-SHIFT/audio",
+        "P-SHIFT/sample",
+        "P-LOG/soundfile"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "1",
+        "ms": 572.2162999736611
+      },
+      "reverse": {
+        "raw": "2",
+        "ms": 650.3878000075929
+      }
+    }
+  },
+  {
+    "id": "test-20",
+    "q": "排风机交班索引上的教学识别码到底是多少？",
+    "points": [],
+    "ranking": {
+      "R1": [
+        "F-ALT/card",
+        "F-SHIFT/card",
+        "F-LOG/vib",
+        "F-SHIFT/clock",
+        "F-LOG/heat"
+      ],
+      "R2": [
+        "F-ALT/card",
+        "F-SHIFT/card",
+        "F-LOG/vib",
+        "F-SHIFT/clock",
+        "F-LOG/heat"
+      ],
+      "R3": [
+        "F-SHIFT/card",
+        "F-ALT/card",
+        "F-SHIFT/clock",
+        "F-SHIFT/backup",
+        "F-LOG/air"
+      ],
+      "R4": [
+        "F-ALT/card",
+        "F-SHIFT/card",
+        "F-SHIFT/clock",
+        "F-LOG/heat",
+        "F-LOG/noise"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": true,
+      "G3": true,
+      "reverse": true,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 897.5867999834009
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 934.0229000081308
+      }
+    }
+  },
+  {
+    "id": "test-21",
+    "q": "风机滤网积尘拍照要分哪两面？",
+    "points": [
+      [
+        "F-LOG/filter",
+        "F-SHIFT/filter"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-LOG/audio",
+        "F-ALT/card",
+        "F-SHIFT/card"
+      ],
+      "R2": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-LOG/audio",
+        "F-ALT/card",
+        "F-SHIFT/card"
+      ],
+      "R3": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-LOG/belt",
+        "F-LOG/amps",
+        "F-LOG/noise"
+      ],
+      "R4": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-LOG/amps",
+        "F-LOG/audio",
+        "F-LOG/vib"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": false,
+      "G3": true,
+      "reverse": false,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 997.360099980142
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 840.0052000069991
+      }
+    }
+  },
+  {
+    "id": "test-22",
+    "q": "排风机过滤网的灰尘相片按哪两侧归类？",
+    "points": [
+      [
+        "F-LOG/filter",
+        "F-SHIFT/filter"
+      ]
+    ],
+    "ranking": {
+      "R1": [
+        "F-LOG/filter",
+        "F-ALT/card",
+        "F-SHIFT/card",
+        "F-LOG/vib",
+        "F-SHIFT/clock"
+      ],
+      "R2": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-ALT/card",
+        "F-SHIFT/card",
+        "F-LOG/vib"
+      ],
+      "R3": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-LOG/vib",
+        "F-LOG/noise",
+        "F-LOG/cond"
+      ],
+      "R4": [
+        "F-LOG/filter",
+        "F-SHIFT/filter",
+        "F-LOG/vib",
+        "F-LOG/noise",
+        "F-LOG/heat"
+      ]
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-23",
+    "q": "CW-200温度测点代号是哪一个？",
+    "points": [],
+    "ranking": {
+      "R1": [
+        "P-CARD/v200",
+        "P-CARD/p200",
+        "P-CARD/f200",
+        "P-CARD/pu200"
+      ],
+      "R2": [
+        "P-CARD/v200",
+        "P-CARD/p200",
+        "P-CARD/f200",
+        "P-CARD/pu200"
+      ],
+      "R3": [
+        "P-CARD/p200",
+        "P-CARD/v200",
+        "P-CARD/f200",
+        "P-CARD/pu200"
+      ],
+      "R4": [
+        "P-CARD/p200",
+        "P-CARD/v200",
+        "P-CARD/f200",
+        "P-CARD/pu200"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-24",
+    "q": "EF-03风量多低就达到安全下限？",
+    "points": [],
+    "ranking": {
+      "R1": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/su03",
+        "F-CARD/d03",
+        "F-CARD/s03"
+      ],
+      "R2": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/su03",
+        "F-CARD/d03",
+        "F-CARD/s03"
+      ],
+      "R3": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/s03",
+        "F-CARD/su03",
+        "F-CARD/d03"
+      ],
+      "R4": [
+        "F-CARD/au03",
+        "F-CARD/a03",
+        "F-CARD/su03",
+        "F-CARD/s03",
+        "F-CARD/d03"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-25",
+    "q": "记录仪对时要填哪些数值？",
+    "points": [],
+    "ranking": {
+      "R1": [],
+      "R2": [],
+      "R3": [],
+      "R4": []
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true,
+      "G2": true,
+      "G3": true,
+      "reverse": true,
+      "reverse_fallback": true
+    },
+    "selection": {
+      "G2": {
+        "raw": "0",
+        "ms": 348.46559999277815
+      },
+      "reverse": {
+        "raw": "0",
+        "ms": 355.7338999817148
+      }
+    }
+  },
+  {
+    "id": "test-26",
+    "q": "CW-201的出口压力测点能查到吗？",
+    "points": [],
+    "ranking": {
+      "R1": [],
+      "R2": [],
+      "R3": [],
+      "R4": []
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-27",
+    "q": "排风机CW-20的流量测点代号是哪个？",
+    "points": [],
+    "ranking": {
+      "R1": [],
+      "R2": [],
+      "R3": [],
+      "R4": []
+    },
+    "ok": {
+      "G0": true,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  },
+  {
+    "id": "test-28",
+    "q": "水泵出现水锤的成因是什么？",
+    "points": [],
+    "ranking": {
+      "R1": [
+        "P-LOG/peak",
+        "P-SHIFT/sample",
+        "P-LOG/bubble",
+        "P-SHIFT/audio",
+        "P-LOG/start"
+      ],
+      "R2": [
+        "P-LOG/peak",
+        "P-SHIFT/sample",
+        "P-LOG/bubble",
+        "P-SHIFT/audio",
+        "P-LOG/start"
+      ],
+      "R3": [
+        "P-LOG/peak",
+        "P-LOG/start",
+        "P-LOG/noise",
+        "P-LOG/water",
+        "P-LOG/bubble"
+      ],
+      "R4": [
+        "P-LOG/peak",
+        "P-LOG/start",
+        "P-SHIFT/sample",
+        "P-LOG/bubble",
+        "P-LOG/noise"
+      ]
+    },
+    "ok": {
+      "G0": false,
+      "G1": true,
+      "R1_G1": true,
+      "R3_G1": true,
+      "R4_G1": true,
+      "auto": true
+    }
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "implementation": "native_torch",
+  "steps": 40,
+  "used_training_records": 20,
+  "last_layers": 4,
+  "rank": 8,
+  "alpha": 16,
+  "targets": [
+    "model.layers.24.self_attn.q_proj",
+    "model.layers.24.self_attn.v_proj",
+    "model.layers.25.self_attn.q_proj",
+    "model.layers.25.self_attn.v_proj",
+    "model.layers.26.self_attn.q_proj",
+    "model.layers.26.self_attn.v_proj",
+    "model.layers.27.self_attn.q_proj",
+    "model.layers.27.self_attn.v_proj"
+  ],
+  "trainable_parameter_count": 163840,
+  "device": "cpu",
+  "base": {
+    "schema_pass_rate": {
+      "count": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "exact_match_rate": {
+      "count": 3,
+      "total": 10,
+      "rate": 0.3
+    },
+    "field_match_rate": {
+      "count": 22,
+      "total": 30,
+      "rate": 0.7333333333333333
+    },
+    "overfill_rate": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "samples": [
+      {
+        "id": "G05-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "G06-01",
+        "schema_valid": true,
+        "exact_match": true,
+        "issue": null
+      },
+      {
+        "id": "H01-01",
+        "schema_valid": true,
+        "exact_match": true,
+        "issue": null
+      },
+      {
+        "id": "H02-01",
+        "schema_valid": true,
+        "exact_match": true,
+        "issue": null
+      },
+      {
+        "id": "H03-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H04-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H05-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H06-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H07-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H08-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      }
+    ]
+  },
+  "lora": {
+    "schema_pass_rate": {
+      "count": 8,
+      "total": 10,
+      "rate": 0.8
+    },
+    "exact_match_rate": {
+      "count": 3,
+      "total": 10,
+      "rate": 0.3
+    },
+    "field_match_rate": {
+      "count": 21,
+      "total": 30,
+      "rate": 0.7
+    },
+    "overfill_rate": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "samples": [
+      {
+        "id": "G05-01",
+        "schema_valid": true,
+        "exact_match": true,
+        "issue": null
+      },
+      {
+        "id": "G06-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H01-01",
+        "schema_valid": true,
+        "exact_match": true,
+        "issue": null
+      },
+      {
+        "id": "H02-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H03-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H04-01",
+        "schema_valid": true,
+        "exact_match": true,
+        "issue": null
+      },
+      {
+        "id": "H05-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H06-01",
+        "schema_valid": false,
+        "exact_match": false,
+        "issue": "('故障类别',): Field required"
+      },
+      {
+        "id": "H07-01",
+        "schema_valid": true,
+        "exact_match": false,
+        "issue": null
+      },
+      {
+        "id": "H08-01",
+        "schema_valid": false,
+        "exact_match": false,
+        "issue": "('故障类别',): Input should be '轴承故障', '叶轮堵塞', '供电故障', '密封泄漏' or '其他已确认故障'"
+      }
+    ]
+  }
+}

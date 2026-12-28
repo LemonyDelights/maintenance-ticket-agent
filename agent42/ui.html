@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>设备维修工单 Agent · V4.2</title>
+  <style>
+    :root{font-family:Inter,"Microsoft YaHei",sans-serif;color:#eaf0f7;background:#101820}
+    body{max-width:980px;margin:36px auto;padding:0 18px}h1{font-size:28px;margin-bottom:8px}
+    p{color:#aebbc9}.panel{background:#192531;border:1px solid #344554;border-radius:12px;padding:18px;margin:16px 0}
+    textarea{box-sizing:border-box;width:100%;min-height:90px;padding:12px;background:#0c141b;color:#f5f7f9;border:1px solid #465a6b;border-radius:8px;font:inherit}
+    button{background:#65d4bb;color:#0b211d;border:0;border-radius:8px;padding:10px 15px;margin:10px 8px 0 0;font-weight:700;cursor:pointer}
+    button.secondary{background:#304555;color:#eaf0f7}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0b1218;padding:14px;border-radius:8px;color:#c9e9e2;min-height:60px}
+    small{color:#9daebc}@media(max-width:700px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <h1>设备维修工单 Agent</h1>
+  <p>V4.2 本地演示 · 合成数据 · 只读参考</p><p><strong>资料仅供参考，不能替代专业诊断、停机决策或维修操作规程。</strong></p>
+  <section class="panel">
+    <button id="new">新建会话</button><small id="sid">尚未创建会话</small>
+    <textarea id="turn" placeholder="例如：2号泵启动后异响，出口压力下降，怀疑叶轮堵塞，尚未拆检。"></textarea>
+    <button id="send">提交工单轮次</button>
+    <button class="secondary" id="correct">示例：现象更正为出口压力下降</button>
+    <button class="secondary" id="revoke">示例：异响是误报，请撤销异响</button>
+  </section>
+  <div class="grid">
+    <section class="panel"><h2>工单状态与证据账本</h2><pre id="state">等待操作</pre></section>
+    <section class="panel"><h2>参考资料与引用</h2><pre id="refs">等待操作</pre></section>
+  </div>
+  <script>
+    let sessionId = null;
+    const $ = (id) => document.getElementById(id);
+    const show = (id, value) => { $(id).textContent = JSON.stringify(value, null, 2); };
+    async function request(path, body) {
+      const response = await fetch(path, body ? {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)} : {});
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.detail || response.statusText);
+      return data;
+    }
+    $('new').onclick = async () => {
+      try { const data = await request('/v42/sessions', {}); sessionId=data.session_id; $('sid').textContent='会话 '+sessionId; show('state', data); show('refs', {}); }
+      catch (error) { show('state', {error:error.message}); }
+    };
+    $('send').onclick = async () => {
+      if (!sessionId) return show('state', {error:'请先新建会话'});
+      try { const data=await request(`/v42/sessions/${sessionId}/turn`, {text:$('turn').value}); show('state', {mode:'规则默认（V4.2 未启用 Qwen）',status:data.workflow.status,asset_id:data.workflow.asset_id,draft:data.draft,active_diagnosis:data.workflow.semantic?.active,observations:data.observations,changes:data.observation_changes,ledger:data.observation_ledger}); show('refs', {status:data.reference.status,items:data.reference.items,passages:data.reference.passages,active_refs:data.refs,invalidated_refs:data.invalidated_refs}); }
+      catch (error) { show('state', {error:error.message}); }
+    };
+    $('correct').onclick = () => { $('turn').value='现象更正为出口压力下降'; };
+    $('revoke').onclick = () => { $('turn').value='异响是误报，请撤销异响'; };
+  </script>
+</body>
+</html>
